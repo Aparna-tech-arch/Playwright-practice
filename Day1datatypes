@@ -1,0 +1,8 @@
+/* Types  of datatype in Javascript */
+var phonenumber = 8754448387 /*declaration'*/
+console.log (phonenumber);
+var rateofinterest = 7.5
+console.log (rateofinterest);
+//Type of operator
+
+
